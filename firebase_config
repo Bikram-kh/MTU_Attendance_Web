@@ -1,0 +1,9 @@
+const firebaseConfig = {
+  apiKey: "AIzaSyAGsRMula6B7FKjZeZZyGjrXFDqCcSLwgk",
+  authDomain: "attendants-mtu.firebaseapp.com",
+  projectId: "attendants-mtu",
+  storageBucket: "attendants-mtu.firebasestorage.app",
+  messagingSenderId: "160991404161",
+  appId: "1:160991404161:web:b34e90e242a81dee822d80",
+  measurementId: "G-16EF63PSBC"
+};
